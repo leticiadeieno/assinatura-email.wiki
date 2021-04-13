@@ -1,8 +1,5 @@
-Facebook 
-![facebook](https://user-images.githubusercontent.com/60821831/114577790-b736b800-9c52-11eb-8291-2b98a1c3a927.png)
+![facebook](https://user-images.githubusercontent.com/60821831/114582437-f8c96200-9c56-11eb-8401-4a09c4499d77.png)
 
-Instagram
-![instagram](https://user-images.githubusercontent.com/60821831/114577946-d6cde080-9c52-11eb-99a3-d48f7e506420.png)
+![instagram](https://user-images.githubusercontent.com/60821831/114582461-fd8e1600-9c56-11eb-9aa2-4e0c4bc292ca.png)
 
-Linkedin
-![linkedin](https://user-images.githubusercontent.com/60821831/114577959-db929480-9c52-11eb-849d-7b79c9440c41.png)
+![linkedin](https://user-images.githubusercontent.com/60821831/114582488-0252ca00-9c57-11eb-8f72-6fa27c31aeb7.png)
